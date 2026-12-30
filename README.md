@@ -19,7 +19,7 @@
 ## 🏗️ System Architecture
 
 <p align="center">
-  <img src="./assets/nexus-architecture" alt="NEXUS System Architecture" width="100%" />
+  <img src="assets/nexus-architecture" alt="NEXUS System Architecture" width="100%" />
 </p>
 
 ### Request & Processing Lifecycle
